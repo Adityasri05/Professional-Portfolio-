@@ -21,10 +21,10 @@
 4. Change the home page shell to the dark visual system.
 
 ## Next implementation passes
-### Pass 2 — Project storytelling
-- Redesign the flagship project feature and project cards around product screenshots, concise summaries and clear project status.
-- Keep case-study routes and lifecycle data.
-- Audit all technical claims and repository metrics before presenting them as verified.
+### Pass 2 — Project storytelling (initial pass implemented)
+- Replaced dense brutalist project cards with spacious editorial cards and restrained abstract previews.
+- Preserved case-study routes, lifecycle labels, live links, GitHub links and project data.
+- Next: add authentic product screenshots and audit technical claims and repository metrics before presenting them as verified.
 
 ### Pass 3 — Expertise and journey
 - Consolidate overlapping capability and skills content.
