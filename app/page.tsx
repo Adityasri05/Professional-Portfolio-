@@ -14,47 +14,21 @@ import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#F5F3EE] flex flex-col selection:bg-[#C7FF3D] selection:text-black">
-      {/* 3-Zone Navigation Header */}
+    <div className="min-h-screen flex flex-col bg-[#101113] text-[#F1F0EC] selection:bg-[#7798B8] selection:text-[#101113]">
       <Navbar />
-
-      {/* Main Page Flow */}
       <main className="flex-1">
-        {/* Editorial Hero */}
         <Hero />
-
-        {/* Horizontal Marquee */}
         <MarqueeStrip />
-
-        {/* Professional About */}
         <About />
-
-        {/* 4 Editorial Capability Pillars */}
         <Capabilities />
-
-        {/* Flagship Hirevium & Curated Selected Projects */}
         <FeaturedProjects />
-
-        {/* Interactive D3 Bubble Chart: Technologies × Projects Force Graph */}
         <TechBubbleChart />
-
-        {/* Algorithmic Rigor & LeetCode (60+ Solved, Java) */}
         <LeetCodeSection />
-
-        {/* Categorized Technical Skills */}
         <SkillsSection />
-
-        {/* Industry Experience & Academic Timeline */}
         <ExperienceSection />
-
-        {/* GDG on Campus Leadership */}
         <GdgLeadership />
-
-        {/* Interactive Recruiter Contact Section */}
         <ContactSection />
       </main>
-
-      {/* Clean Editorial Footer */}
       <Footer />
     </div>
   );
